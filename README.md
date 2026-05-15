@@ -82,6 +82,3 @@ Currently learning:
 
 ---
 
-<p align="center">
-  <i>Building my path toward AI Engineering, one project at a time.</i>
-</p>
