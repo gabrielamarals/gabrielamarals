@@ -26,22 +26,7 @@
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
 </p>
 
-Currently learning:
-- Python fundamentals
-- Algorithms and Logic
-- Object-Oriented Programming
-- Git & GitHub
 
----
-
-## 📚 Current Studies
-
-- Calculus I
-- Logic
-- Vectors and Analytic Geometry
-- Programming foundations
-
----
 
 ## 🎯 2026 Goals
 
